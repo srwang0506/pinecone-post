@@ -1,0 +1,34 @@
+.sea6{--ocean:linear-gradient(#22646c,#133f53);--line:#723f27;--rim:inset 0 0 0 2px #ffdfa0,0 4px 7px #0929364a;color:#1e565a;text-align:left;touch-action:none;user-select:none;font:700 17px/1.45 "PingFang SC","Microsoft YaHei",sans-serif}
+.sea6 #s6world{display:block;width:1200px;height:700px;cursor:crosshair}
+.sea6 button{font:inherit;line-height:1.4;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(#fff9de,#ffe2aa);color:#633b1e;border:2px solid var(--line);box-shadow:inset 0 2px #fff6ca,inset 0 -4px #e0af69,0 3px 5px #122d483d;border-radius:16px;min-height:45px;padding:7px 19px 9px;cursor:pointer;white-space:nowrap}
+.sea6 button:hover{filter:brightness(1.08);transform:translateY(-2px)}.sea6 button:active{transform:translateY(1px)}
+.sea6 .s6dark,.sea6 .s6badge,.sea6 .s6stock,.sea6 .s6helm,.sea6 .s6mini,.sea6 .s6toast{color:#fff4cd;background:var(--ocean);border:2px solid var(--line);border-radius:20px;box-shadow:var(--rim)}
+.sea6 .s6gold{background:linear-gradient(#ffeb92,#f6ad44);box-shadow:inset 0 3px #fff7bc,inset 0 -4px #d97c28,0 3px 5px #122d483c}
+.sea6 small,.sea6 b{display:block}.sea6 small{font:600 14px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}
+.sea6 .s6head,.sea6 .s6quick,.sea6 .s6guide,.sea6 .s6toast{position:absolute;display:flex;align-items:center;gap:10px}
+.sea6 .s6head{top:17px;left:20px;right:20px;pointer-events:none}
+.sea6 .s6head button{pointer-events:auto}
+.sea6 .s6badge,.sea6 .s6stock,.sea6 .s6helm{display:flex;align-items:center;gap:10px}
+.sea6 .s6badge{min-width:203px;padding:6px 20px 6px 11px}.sea6 .s6badge b{font-size:22px;letter-spacing:2px}
+.sea6 .s6stock{padding:8px 22px;margin:auto;font-size:16px}
+.sea6 .s6quick{flex-direction:column;right:19px;top:248px}.sea6 .s6icon{padding:7px 12px 9px;gap:1px;flex-direction:column;min-width:76px}
+.sea6 .s6guide{bottom:19px;left:19px;align-items:flex-end;gap:128px}
+.sea6 .s6mini{padding:7px;overflow:hidden;position:relative}
+.sea6 .s6mini canvas{width:172px;height:103px;border-radius:12px}.sea6 .s6mini small{position:absolute;bottom:7px;right:10px;color:#fffcc5;text-shadow:0 2px 4px #193241}
+.sea6 .s6helm{padding:10px 12px 10px 24px;justify-content:space-between;min-width:509px}.sea6 .s6helm b{font-size:19px}
+.sea6 .s6toast{top:110px;left:50%;transform:translate(-50%,-10px);opacity:0;transition:.2s;pointer-events:none;z-index:8;padding:12px 23px;white-space:nowrap}
+.sea6 .s6toast.show{transform:translate(-50%,0);opacity:1}
+.sea6 .s6modal:not(:empty){position:absolute;inset:0;background:#09293280;display:grid;place-items:center;z-index:6;backdrop-filter:blur(3px)}
+.sea6 .s6sheet{width:781px;border:4px solid #693920;padding:25px 36px 31px;background:linear-gradient(155deg,#fffadf,#fceac8);border-radius:32px;box-shadow:inset 0 0 0 3px #fff8c7,inset 0 0 0 6px #e4b676,0 7px 0 #743a1d,0 21px 36px #1416234d;animation:seaArrive .2s ease-out}
+@keyframes seaArrive{from{transform:translateY(11px);opacity:.35}}
+.sea6 .s6sheet header{display:flex;align-items:center;justify-content:space-between;border-bottom:2px dashed #cc9f59;padding-bottom:13px}
+.sea6 .s6sheet h2{margin:0;font-size:29px}.sea6 .s6sheet header small{color:#975126;letter-spacing:2px}
+.sea6 .s6sheet .s6x{font-size:27px;line-height:1;padding:0;width:46px;border-radius:50%;color:white;background:#c85739;box-shadow:inset 0 2px #ffb490,inset 0 -4px #9d3c28}
+.sea6 .s6map{width:967px;text-align:center}.sea6 .s6map header{text-align:left}
+.sea6 .s6chart{position:relative;margin:16px auto 0}.sea6 .s6chart canvas{width:100%;border:3px solid #8f603b;border-radius:16px}.sea6 .s6chart>div{position:absolute;transform:translate(-50%,-22%)}
+.sea6 .s6sheet footer,.sea6 .s6bill,.sea6 .s6cards,.sea6 .s6flora,.sea6 .s6project{display:flex;align-items:center;gap:13px;justify-content:center;margin:20px auto 5px}
+.sea6 .s6project{line-height:1.85;gap:33px}.sea6 .s6project>*:first-child{flex:none}
+.sea6 .s6project b{color:#99532c;display:inline}.sea6 .s6bill>div{padding:9px 14px;border:1px solid #bbb36c;background:#f2f1c6;border-radius:14px}.sea6 .s6bill .lack{color:#9c331c;background:#ffdbc2;border-color:#ce8c5a}
+.sea6 .s6cards button{width:33%;flex-direction:column;padding:14px}.sea6 .s6cards b{font-size:19px}
+.sea6 .s6flora button{flex:1;padding:10px 8px;gap:9px;text-align:left}.sea6 .s6flora button small,.sea6 .s6cards button small{color:#287168}
+.sea6 .s6badge small,.sea6 .s6helm small{color:#b8f3ea}.sea6 .s6toast:not(.show){transition:none}

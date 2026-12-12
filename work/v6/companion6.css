@@ -1,0 +1,78 @@
+.cpTravel{--cpPine:#194c45;--cpCream:#fff6d9;--cpEdge:#985d30;--cpShadow:inset 0 1px 2px #fff5bf8c,0 3px 0 #5f3320aa,0 6px 13px #3f221232;isolation:isolate}
+.cpTravel .cpBackdrop{position:absolute;inset:-4px;backdrop-filter:blur(4px);background:linear-gradient(25deg,#1d3f3b9c,#3d282345)}
+.cpTravel .cpTitle,.cpTravel .cpStats,.cpTravel .cpTop,.cpTravel .cpBtn,.cpTravel .cpPost,.cpTravel .cpRail,.cpTravel .cpName,.cpTravel .cpInfo,.cpTravel .cpActions,.cpTravel .cpChoices,.cpTravel .cpRow,.cpTravel .cpMarks{display:flex;align-items:center;gap:12px}
+.cpTravel .cpTop,.cpTravel .cpPost,.cpTravel .cpRail,.cpTravel .cpShade,.cpTravel .cpMsg{position:absolute;z-index:1}
+.cpTravel .cpTop{top:16px;left:36px;right:36px}
+.cpTravel .cpTitle,.cpTravel .cpStats,.cpTravel .cpRail,.cpTravel .cpMsg{background:linear-gradient(140deg,#305d52fa,#153c3afa);border:2px solid #f6c672;color:#fff5c1;box-shadow:var(--cpShadow);border-radius:18px;padding:5px 16px}
+.cpTravel .cpTitle b{font:900 24px/1.25 "Songti SC",serif;letter-spacing:3px;color:#fff5d3}
+.cpTravel .cpTitle small,.cpTravel .cpStats small{color:#e8d79a;font-size:13px}
+.cpTravel .cpStats{gap:20px;margin-right:auto;padding:9px 18px;font-size:15px}
+.cpTravel .cpStat i,.cpTravel .cpStat u,.cpTravel .cpMeter,.cpTravel .cpMeter i{display:block;border-radius:12px;height:10px;background:#183530}
+.cpTravel .cpStat i{width:125px;margin-top:3px;box-shadow:0 0 0 1px #efffde44}
+.cpTravel .cpStat u{box-shadow:inset 0 -2px #39291325}
+.cpTravel .cpBtn{justify-content:center;padding:9px 16px;gap:6px;line-height:1.4;min-height:42px;font-size:16px;color:#63361f;background:linear-gradient(#fff6db,#edbd70);border:1.5px solid #8d502b;border-radius:14px;box-shadow:var(--cpShadow);white-space:nowrap}
+.cpTravel .cpBtn.green,.cpTravel .cpBtn.dark{background:linear-gradient(#388877,#1f5c4f);border-color:#784824;color:#fff8d6}
+.cpTravel .cpBtn.dark{background:#653721e6;border-color:#ffd481}
+.cpTravel .cpPost,.cpTravel .cpShade article{border:3px solid #754323;border-radius:27px;background:radial-gradient(ellipse at 52% 4%,#fffbee,#ffe9ba);box-shadow:inset 0 0 0 4px #fff8dd,inset 0 0 0 6px #dab67c,0 0 0 3px #f0c272,0 9px 24px #3324128c}
+.cpTravel .cpPost{top:103px;left:36px;width:1128px;height:416px;padding:14px;gap:17px}
+.cpTravel .cpWindow{width:649px;height:382px;isolation:isolate;position:relative;border:2px solid #985e33;border-radius:17px;overflow:hidden;flex-shrink:0}
+.cpTravel .cpLandscape,.cpTravel .cpInteractive{position:absolute;inset:0;background-position:center;background-size:cover}
+.cpTravel .cpLandscape:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 56px #32201683;background:linear-gradient(140deg,#1b201880,transparent 43%)}
+.cpTravel .cpSceneHead{position:absolute;top:20px;left:24px;color:#fff8d2;text-shadow:0 2px 4px #332110c9}
+.cpTravel .cpSceneHead span{font-size:15px;display:block;letter-spacing:1px}
+.cpTravel .cpSceneHead b{font:900 32px/1.5 "Songti SC",serif;letter-spacing:3px}
+.cpTravel .cpLine{position:absolute;bottom:16px;left:50%;translate:-50% 0;background:#172e27e6;border:1px solid #efce7b;color:#fff6ca;border-radius:15px;padding:5px 16px;font-size:15px;white-space:nowrap;pointer-events:none}
+.cpTravel .cpLine:empty{display:none}
+.cpTravel .cpPet{position:absolute;left:50%;top:58%;translate:-50% -50%;pointer-events:none;filter:drop-shadow(2px 5px 3px #5e391d6e)}
+.cpTravel .cpPet:after{content:'';position:absolute;left:9%;right:10%;bottom:-11%;background:radial-gradient(ellipse,#38221277,transparent 70%);height:16%}
+.cpTravel .cpPet .paint5{animation:cpSwoop 2.15s ease-in-out infinite;transform-origin:50% 85%}
+.cpTravel .cpPet.cpAway{animation:cpFly 10s ease-in-out infinite}
+.cpTravel .cpAway:after{opacity:.3;bottom:-45%}
+@keyframes cpSwoop{0%,100%{transform:translateY(1px) rotate(2deg)}54%{transform:translateY(-15px) rotate(-6deg)}}
+@keyframes cpFly{0%{left:-14%;top:53%;transform:scale(.65)}38%{left:42%;top:46%;transform:scale(.96)}55%{left:61%;top:53%;transform:scale(.84)}100%{left:116%;top:28%;transform:scale(.53)}}
+.cpTravel .cpSide{width:427px;height:373px;padding:0 12px 0 3px;display:flex;flex-direction:column;justify-content:space-evenly;gap:9px}
+.cpTravel .cpName{border-bottom:1px dashed #cda46a;padding-bottom:6px}
+.cpTravel .cpName h2{font-size:28px;max-width:221px;line-height:1.25}
+.cpTravel .cpName>b{margin-left:auto;background:#f7e0aa;color:#81491f;padding:3px 11px;border-radius:15px;font-size:15px}
+.cpTravel .cpSide small{font-size:14px;color:#81603c}
+.cpTravel .cpSide .cpChoices button{flex:1;flex-direction:column;background:#fffcf0;padding:8px 6px;border-color:#cda572;gap:3px}
+.cpTravel .cpChoices button.chosen,.cpTravel .cpBtn.chosen{color:var(--cpPine);background:#e3f0d3;border-color:#246d52;box-shadow:inset 0 0 0 2px #62866c,0 3px #26513961}
+.cpTravel .cpInfo{min-height:59px}
+.cpTravel .cpInfo b{font-size:16px}
+.cpTravel .cpPrimary button{width:100%;font-size:18px;min-height:46px}
+.cpTravel .cpActions button{flex:1;padding:5px 8px;min-height:45px}
+.cpTravel .cpPlan{padding:10px 14px;background:#fff8e1;border:1px solid #d2a76a;border-radius:16px}
+.cpTravel .cpPlan p{font-size:17px;margin:4px 0}
+.cpTravel .cpMeter{background:#a57f4b;margin:8px 0;height:12px}
+.cpTravel .cpMeter i{height:100%;background:linear-gradient(135deg,#81d7c0,#287e70);transition:width .3s}
+.cpTravel .cpRail{left:36px;right:36px;bottom:20px;justify-content:space-between;gap:13px;min-height:139px;padding:11px 17px}
+.cpTravel .cpRail .cpBtn,.cpTravel .cpGrid .cpBtn{flex:1;flex-direction:column;gap:5px;padding:5px 5px 6px;min-width:0;background:#fff3ce;border-radius:12px;color:#58321f}
+.cpTravel .cpRail .cpBtn.chosen{background:#ffdf88;translate:0 -7px;box-shadow:0 0 0 2px #fff2b9,0 4px 10px #23190fcd}
+.cpTravel .cpMini{position:relative;width:100%;height:73px;background-size:cover;background-position:center;border-radius:8px;border:1px solid #91694270;display:grid;place-items:end end}
+.cpTravel .cpMini em{font-style:normal;font-size:12px;font-weight:800;position:absolute;bottom:4px;right:5px;background:#274139da;color:#fff5ba;border-radius:9px;padding:2px 9px}
+.cpTravel .cpLocked .cpMini{filter:saturate(.35) brightness(.83)}
+.cpTravel .cpShade{inset:0;background:#1623218c;display:grid;place-items:center;z-index:5;backdrop-filter:blur(2px)}
+.cpTravel .cpShade article{width:588px;position:relative;text-align:center;padding:29px 42px;max-height:670px}
+.cpTravel .cpShade article.cpWide{width:890px}
+.cpTravel .cpShade h2{font-size:29px;margin-bottom:16px}
+.cpTravel .cpBtn.cpX{position:absolute;top:13px;right:14px;width:35px;height:35px;min-height:35px;border-radius:50%;padding:0 0 4px;background:#9e4423;color:#fff1d0;font-size:26px}
+.cpTravel .cpPhoto{position:relative;height:224px;border:6px solid #fffef4;box-shadow:0 0 0 1px #be965e,0 3px 7px #5126095c;background-size:cover;background-position:center;display:flex;justify-content:center;align-items:end;gap:23px;rotate:-1deg}
+.cpTravel .cpPhoto span{position:absolute;top:5px;left:5px;font-size:14px;background:#382717c9;border-radius:11px;color:#ffeec2;padding:3px 13px}
+.cpTravel .cpShade p{font-size:17px;line-height:1.75;margin:15px 0 8px}
+.cpTravel .cpGift{margin-top:12px;font-size:16px;padding:9px 11px;background:#f7dfaa;color:#744425;border-radius:14px}
+.cpTravel .cpRow{justify-content:center;margin-top:15px}
+.cpTravel .cpGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.cpTravel .cpGrid .cpBtn{font-size:14px;line-height:1.3}
+.cpTravel .cpGrid .cpMini{height:78px}
+.cpTravel .cpGrid .chosen{background:#efd077}
+.cpTravel .cpMarks{gap:10px}
+.cpTravel .cpMarks i{width:29px;height:29px;display:block;background:#e6d4a7;border:2px solid #996333;border-radius:50%;box-shadow:inset 0 0 0 3px #fff4ca}
+.cpTravel .cpMarks .hit{background:#45a88e}
+.cpTravel .cpMarks .miss{background:#ed8664}
+.cpTravel .cpBubble,.cpTravel .cpRing{position:absolute;translate:-50% -50%;border-radius:50%}
+.cpTravel .cpBubble{width:67px;height:68px;display:grid;place-items:center}
+.cpTravel .cpBubble i{width:61px;height:61px;border:2px solid #fff;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 4%,#ffffff55 10%,#8bdff953 44%,#ecd6fa99 76%,#efd899aa 100%);box-shadow:inset 0 -7px 8px #82d1e376,inset 0 5px 5px #fffff677,0 3px 11px #2349646b;animation:cpFloat 2.3s infinite alternate ease-in-out;animation-delay:calc(var(--n)*-.55s)}
+@keyframes cpFloat{to{translate:0 -10px}}
+.cpTravel .cpRing{top:235px;width:141px;height:165px;border:9px solid #6cf5a3;box-shadow:0 0 14px 2px #fff,0 0 0 3px #205347,inset 0 0 0 3px #1a6454,inset 0 0 25px #abffbd}
+.cpTravel .cpMsg{left:50%;translate:-50% 0;top:92px;padding:7px 19px;z-index:6;pointer-events:none;white-space:nowrap}
+.cpTravel .cpMsg:empty,.cpTravel .cpShade:empty{display:none}

@@ -1,0 +1,72 @@
+.iWing{--deep:#1d463e;--honey:#ebc180;--milk:#fff5d9;--wood:#73402b;--edge:1.5px solid #9b643c;--shade:0 4px 0 #67371eb3,0 7px 13px #3a1d214a;isolation:isolate}
+.iWing .iWorld,.iWing .iStrip,.iWing .iArt,.iWing .iRoom,.iWing .iProps{position:absolute;inset:0}
+.iWing .iWorld{width:7200px;cursor:crosshair;will-change:transform}
+.iWing .iRoom{width:1200px}
+.iWing .iArt{background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+.iWing .iArt:after{position:absolute;content:'';inset:0;background:linear-gradient(180deg,#32140238,transparent 22%,transparent 77%,#61382155),radial-gradient(ellipse at 50% 40%,transparent 60%,#44301640)}
+.iWing .iJoin{position:absolute;left:-36px;top:0;width:72px;height:393px;background:linear-gradient(90deg,#482619,#ad6c3e 18%,#764534 29%,#b77a49 46%,#6b3829 75%,#2e1c16);border:5px solid #643323;box-shadow:inset 6px 0 #f0bc6440,0 0 26px #41261375;border-radius:0 0 12px 12px;z-index:302}
+.iWing .iJoin:after{content:'';position:absolute;top:100%;left:3px;width:56px;height:324px;background:repeating-linear-gradient(#633525,#98552c 41px,#653825 43px);border:4px solid #60311e;border-inline-color:#d69952;box-shadow:0 -11px 0 10px #76462a}
+.iWing .iActor,.iWing .iDec,.iWing .iObj{position:absolute;display:grid;place-items:end center;pointer-events:none;transform-origin:center bottom;line-height:1}
+.iWing .iDec,.iWing .iObj{translate:-50% -100%}
+.iWing .iObj{pointer-events:auto;cursor:pointer}
+.iWing .iActor:before,.iWing .iObj:before,.iWing .iDec:before{position:absolute;content:'';height:19%;width:112%;bottom:-6%;border-radius:50%;background:radial-gradient(ellipse,#461f1875,transparent 69%);pointer-events:none}
+.iWing .iObj:hover{filter:drop-shadow(0 0 6px #ffe995)}
+.iWing .iObj>b{font-size:15px;white-space:nowrap;position:absolute;left:50%;bottom:calc(100% + 10px);translate:-50% 0;line-height:1.55;padding:2px 13px;color:#fff8dc;background:#44291ce8;box-shadow:0 2px 7px #4930245e;border:1.5px solid #f5da92;border-radius:16px;text-shadow:0 1px #261411}
+.iWing .iPerson b,.iWing .iLift b{background:#195349ed}
+.iWing .iPerson>.paint5,.iWing .iWave>.arttile6{animation:iBob 2.7s ease-in-out infinite}
+@keyframes iBob{50%{translate:0 -5px}}
+.iWing .iGlow:after{content:'✦';font-size:34px;color:#fff7b3;text-shadow:0 1px 2px #9b5420,0 0 10px #ffe429;position:absolute;top:3%;right:0;animation:iBob 1s infinite}
+.iWing .iPot{display:flex;align-items:flex-end;justify-content:center;width:125px;height:119px}
+.iWing .iPot .spr{bottom:18px}
+.iWing .iPot:after{content:'';position:absolute;bottom:0;width:81px;height:33px;background:linear-gradient(90deg,#7e3019,#efa061 38%,#9c4825);border:3px solid #6b3720;box-shadow:inset 0 5px #efa061,inset 0 7px #8d3919;border-radius:15% 15% 35% 35%}
+.iWing .iBush em{position:absolute;top:-25px;animation:iBob 2.5s infinite}
+.iWing .iBulb .arttile6{filter:hue-rotate(var(--bulb))}
+.iWing .iAim{position:absolute;width:46px;height:22px;display:none;border:3px solid #fff6c2;box-shadow:0 0 11px #fff6c2;translate:-50% -50%;border-radius:50%;z-index:303;pointer-events:none}
+.iWing .iFurn svg{filter:drop-shadow(0 4px 2px #4416004d);stroke-width:2.4}
+.iWing.iEdit .iFurn{pointer-events:auto}
+.iWing.iEdit .iObj,.iWing.iEdit .iActor{visibility:hidden}
+.iWing .iChosen{filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 11px #ffeca9)}
+.iWing .iTop,.iWing .iTray,.iWing .iNote,.iWing .iDirections,.iWing .iNotice{position:absolute;z-index:900}
+.iWing .iTop{left:22px;right:22px;top:17px;display:flex;align-items:start;justify-content:space-between;pointer-events:none}
+.iWing .iHouse,.iWing .iBtn,.iWing .iTray,.iWing .iNote,.iWing .iNotice{display:flex;align-items:center;justify-content:center;gap:8px;padding:9px 15px;border:var(--edge);border-radius:19px;box-shadow:inset 0 2px #fffeee,0 0 0 2px #f6d896,var(--shade);background:linear-gradient(#fffbe7,#f9e1af);color:var(--wood);line-height:1.4}
+.iWing .iHouse,.iWing .iTray{background:linear-gradient(#2f564a,#193a38);color:var(--milk);box-shadow:inset 0 1px #ffffff54,0 0 0 2px #f6d896,var(--shade)}
+.iWing .iHouse{padding:7px 23px 8px 13px;gap:14px}
+.iWing .iHouse b{font-size:23px;letter-spacing:2px;font-family:'Songti SC',serif}
+.iWing .iHouse small{font-size:14px;color:#ffe5b7}
+.iWing .iTools,.iWing .iMoney,.iWing .iLine,.iWing .iRoute,.iWing .iFloor,.iWing .iPaper{display:flex;align-items:center;justify-content:center;gap:14px}
+.iWing .iTools .iBtn{pointer-events:auto;font-size:16px;height:44px;gap:6px;padding:6px 13px}
+.iWing .iBtn{min-height:41px;font-weight:800;font-size:16px;padding:7px 17px;border-radius:14px;box-shadow:inset 0 2px #fffeee,0 3px #814022,0 5px 12px #4823154f}
+.iWing .iBtn.green,.iWing .iBtn.iNow{color:var(--milk);background:linear-gradient(#388d77,#206151);box-shadow:inset 0 2px #b2f4bd5c,0 3px #253d2b,0 5px 12px #4823154f;border-color:#eec582}
+.iWing .iNote{left:24px;top:101px;font-size:14px;border-radius:11px;padding:7px 13px;gap:0;pointer-events:none}
+.iWing .iTray{left:50%;translate:-50% 0;bottom:19px;gap:12px;min-height:64px;white-space:nowrap;padding:7px 17px}
+.iWing .iTray .iMoney{gap:8px;padding-right:10px}
+.iWing .iTray small{font-size:15px;color:#fffadc;padding:0 12px}
+.iWing .iTray .iBtn{padding:6px 13px}
+.iWing .iDirections{top:533px;width:100%;pointer-events:none}
+.iWing .iDirections .iBtn{position:absolute;pointer-events:auto;background:#382a20d8;border:1px solid #ffefb4;color:#fff9de;box-shadow:0 2px 3px #45261f60;min-height:32px;font-size:15px}
+.iWing .iDirections .left{left:-4px;border-radius:0 20px 20px 0}
+.iWing .iDirections .right{right:-4px;border-radius:20px 0 0 20px}
+.iWing .iNotice{top:114px;left:50%;translate:-50% 0;pointer-events:none;background:#1d473ef7;color:white;z-index:1201;box-shadow:0 3px 13px #582a2366;border-color:#ffdf96;white-space:nowrap}
+.iWing .iNotice:empty,.iWing .iDialog:empty{display:none}
+.iWing .iDialog{position:absolute;inset:0;background:#1621206b;display:grid;place-items:center;z-index:1200}
+.iWing .iDialog article{max-width:790px;min-width:500px;min-height:225px;border:3px solid #825239;border-radius:27px;background:radial-gradient(ellipse at top,#fffdf0,#ffedc7);box-shadow:0 0 0 4px #ffdfa3,0 11px 36px #251d1a86,inset 0 0 0 4px #fff7e1;padding:26px 35px;position:relative;text-align:center;display:flex;align-items:center;flex-direction:column;gap:15px}
+.iWing .iDialog article.iWide{max-width:none;width:1048px}
+.iWing .iDialog article h2{font-size:30px;margin:-8px 0 6px}
+.iWing .iDialog p{font-size:16px;margin:6px}
+.iWing .iDialog article>.iLine p{max-width:365px;text-align:left;line-height:1.85}
+.iWing .iX{position:absolute;right:15px;top:14px;border-radius:50%;width:35px;height:35px;display:grid;place-content:center;color:white;font-size:25px;background:#a85032;border:2px solid #7f3a1d}
+.iWing .iRoute .iBtn,.iWing .iFloor .iBtn,.iWing .iCabinet .iBtn{flex-direction:column;gap:5px}
+.iWing .iRoute .iBtn{width:147px;padding:12px 6px}
+.iWing .iRoute small,.iWing .iGrid small,.iWing .iCabinet small{font-size:14px;font-weight:600}
+.iWing .iFloor .iBtn{padding:5px 5px 8px}
+.iWing .iThumb{width:130px;height:83px;border-radius:11px;background-size:cover;position:relative}
+.iWing .iThumb em{position:absolute;right:5px;top:5px;background:var(--deep);color:white;width:23px;border-radius:50%}
+.iWing .iGrid,.iWing .iCabinet{display:grid;gap:12px;width:100%;grid-template-columns:repeat(3,1fr)}
+.iWing .iGrid .iBtn{text-align:left;justify-content:start;padding:7px 13px;background:#fff9e5}
+.iWing .iGrid .iDone{background:#dcf1cb}
+.iWing .iGrid .iBtn span{line-height:1.5}
+.iWing .iGrid+p .iBtn{display:inline-flex;vertical-align:middle}
+.iWing .iCabinet{grid-template-columns:repeat(8,1fr)}
+.iWing .iCabinet .iBtn{padding:8px 4px;font-size:14px}
+.iWing .iPaper{gap:3px;padding:14px 19px;border-radius:11px;border:2px solid #c28e50;background:#fffcf1}
+.iWing .iPaper i{display:block;width:35px;height:41px;background:linear-gradient(45deg,#db802a,#ffbd41);border:2px dashed #90572d}

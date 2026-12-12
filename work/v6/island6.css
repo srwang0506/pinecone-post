@@ -1,0 +1,60 @@
+.ranges6 #i6world{display:block;width:100%;height:100%;touch-action:none}
+.ranges6 header,.ranges6 footer,.ranges6 .i6menu,.ranges6 .i6sign,.ranges6 .i6step,.ranges6 .i6hd,.ranges6 .i6spread,.ranges6 .i6event,.ranges6 .i6wheel{display:flex;align-items:center;gap:10px}
+.ranges6 header,.ranges6 footer{position:absolute;inset:18px 21px auto;justify-content:space-between;pointer-events:none;z-index:2}
+.ranges6 footer{inset:auto 21px 18px;align-items:flex-end}
+.ranges6 .i6menu,.ranges6 .i6sign,.ranges6 .i6step,.ranges6 .i6mini,.ranges6 #i6msg{background:linear-gradient(165deg,#ffffff17,#0d1e2038),var(--range);color:#fff3c9;border-radius:22px;border:2px solid #593824;box-shadow:inset 0 0 0 2px #f8d492,0 4px 10px #2c1e305c;padding:8px 15px;text-align:left}
+.ranges6 .i6menu{padding:7px 10px;gap:4px;border-radius:34px}
+.ranges6 button{pointer-events:auto;transition:filter .18s;font-size:16px;border-radius:25px;padding:8px 16px}
+.ranges6 button:hover{filter:brightness(1.1);background-color:#fff4af1f}
+.ranges6 button.lit,.ranges6 .i6wheel button{background:linear-gradient(#fff0b4,#f3bf69);color:#562e1c;box-shadow:inset 0 0 0 1px #fff3c4,inset 0 -4px 0 #cd78394c;border:1px solid #71371b}
+.ranges6 header b{font:900 24px "Songti SC",serif;letter-spacing:3px}
+.ranges6 header small,.ranges6 footer small,.ranges6 .i6mini small{font-size:14px;font-weight:550;color:#fbe5ae}
+.ranges6 .i6mini{position:absolute;top:94px;right:23px;padding:6px 6px 1px;text-align:center;border-radius:16px;z-index:2}
+.ranges6 #i6radar{width:147px;height:110px;display:block;border-radius:11px}
+.ranges6 .i6step{min-width:304px;padding:10px 19px 10px 13px}.ranges6 .i6step b{font-size:18px}
+.ranges6 #i6msg{position:absolute;top:100px;left:50%;translate:-50% -10px;opacity:0;transition:opacity .2s,translate .2s;z-index:7;pointer-events:none;white-space:nowrap}
+.ranges6 #i6msg.active{translate:-50% 0;opacity:1}
+.ranges6 #i6pane{position:absolute;inset:0;display:grid;place-items:center;background:#13293694;backdrop-filter:blur(2px);z-index:6}
+.ranges6 #i6pane:empty{display:none}
+.ranges6 #i6pane section{width:650px;border:3px solid #684528;background:radial-gradient(ellipse at top,#fffdf4,#fbefce 80%,#e5c889);border-radius:24px;box-shadow:inset 0 0 0 4px #fffbdd,inset 0 0 0 6px #d4ad65,0 20px 65px #1920237c;padding:23px 31px 31px}
+.ranges6 .i6hd{justify-content:space-between;padding-bottom:10px;border-bottom:1px solid #dcb97a;margin-bottom:14px}
+.ranges6 .i6hd h2,.ranges6 #i6pane h3{color:var(--range)}
+.ranges6 .i6hd button{background:var(--range);color:#fff5d1;width:36px;height:36px;padding:0;font-size:25px;line-height:1}
+.ranges6 #i6pane section.i6map{width:1130px}
+.ranges6 .i6spread,.ranges6 .i6event{gap:24px}
+.ranges6 #i6atlas{cursor:pointer;display:block;border-radius:16px;box-shadow:0 0 0 3px #9d7440}
+.ranges6 #i6pane h3{font:900 20px "Songti SC",serif;margin:22px 0 8px}
+.ranges6 #i6pane h3:first-child{margin-top:0}
+.ranges6 #i6pane .i6spread p{font-size:16px;margin:5px 0}
+.ranges6 .i6spread .lit{margin-top:8px}
+.ranges6 .i6wheel{gap:7px}
+.ranges6 .i6wheel button{padding:8px 11px}
+.ranges6 #i6dial{display:inline-grid;place-items:center;width:48px;height:48px;font:bold 32px serif;border:2px solid #ac7944;border-radius:100%;background:var(--range);color:#ffdf85;transition:transform .18s}
+.ranges6 .i6letter{margin-top:8px;color:var(--range);padding-top:7px;border-top:1px dashed #cbaf77}
+.ranges6 #i6pane section.i6Ledger{width:969px}
+.ranges6 #i6pane section.i6Yard{width:759px}
+.ranges6 #i6pane section.i6Store{width:745px}
+.ranges6 .i6Balance,.ranges6 .i6BuildBtns,.ranges6 .i6Help,.ranges6 .i6Dev{display:flex;align-items:center;gap:10px}
+.ranges6 .i6Balance{justify-content:space-between;color:var(--range);background:#e8d9ad77;border:1px solid #d9b77c;border-radius:12px;padding:11px 19px;font-size:16px;margin-top:16px}
+.ranges6 .i6Balance .missing{color:#bb4126}
+.ranges6 .i6Plots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:19px 0 20px}
+.ranges6 .i6Plots button{display:grid;justify-items:center;padding:16px 8px 13px;background:linear-gradient(#fffdf2,#f7e8bd);border:1.5px solid #d2af74;border-radius:16px;box-shadow:0 3px 0 #764f2f21}
+.ranges6 .i6Plots button:hover{filter:none;background:#fffdf3;border-color:var(--range);translate:0 -2px}
+.ranges6 .i6Plots i,.ranges6 .i6Sketch>i{display:block;margin-bottom:13px;width:147px;height:141px;filter:drop-shadow(0 5px 2px #62401f30)}
+.ranges6 .i6Plots button b{font:900 22px "Songti SC",serif;color:var(--range)}
+.ranges6 .i6Plots button small{margin:8px auto 2px;font-size:14px;color:#995327}
+.ranges6 .i6Plots button em{font-size:14px;font-weight:600;color:#805a2c;font-style:normal}
+.ranges6 .i6Plots button span,.ranges6 .i6Help button,.ranges6 .i6BuildBtns button,.ranges6 .i6Sketch span{background:var(--range);color:#fff9df;font-size:15px;padding:8px 14px;border-radius:22px;white-space:nowrap}
+.ranges6 .i6Plots button span{margin-top:13px}
+.ranges6 .i6Help{font-size:15px;line-height:1.8}
+.ranges6 .i6Help b{color:var(--range)}
+.ranges6 .i6Help span{margin-right:auto}
+.ranges6 .i6Dev{align-items:center;gap:27px;padding-top:6px}
+.ranges6 .i6Sketch{display:grid;justify-items:center;min-width:221px;padding:14px;background:radial-gradient(#fffcee,#e8d9ad85);border-radius:19px}
+.ranges6 .i6Sketch>i{width:159px;height:150px}
+.ranges6 .i6Sketch>div{width:169px;height:6px;background:#a37b5544;border-radius:9px;overflow:hidden;margin-top:13px}
+.ranges6 .i6Sketch>div i{display:block;height:100%;background:var(--range);transition:width .25s}
+.ranges6 .i6BuildBtns{justify-content:flex-end;margin-top:22px}
+.ranges6 .i6BuildBtns .lit,.ranges6 .i6Help .lit{background:linear-gradient(#fff0b4,#f3bf69);color:#562e1c}
+.ranges6 .i6BuildBtns button:disabled{opacity:.5;cursor:default}
+.ranges6 .i6Benefit{margin:12px auto 0;text-align:center}

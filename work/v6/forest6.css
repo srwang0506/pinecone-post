@@ -1,0 +1,57 @@
+/* 月灯森林 */
+.forestStage{--pine:#173e3a;--ink:#254f44;--light:#fff2c9;--line:#dbb874;--gold:#ffc865;color:var(--light);background:#174138;line-height:1.45}
+.forestStage #f6cv{display:block;width:1200px;height:700px;touch-action:none;outline:none}
+.forestStage.isCamera #f6cv{cursor:none!important}
+.forestStage .f6top,.forestStage #f6bar,.forestStage .f6title,.forestStage .f6nav,.forestStage #f6res,.forestStage #f6res span,.forestStage button,.forestStage .f6hint,.forestStage .f6focus,.forestStage .f6focus b,.forestStage #f6modal header,.forestStage #f6modal footer,.forestStage .f6budget,.forestStage .f6budget div,.forestStage .f6develop{display:flex;align-items:center;gap:9px}
+.forestStage .f6top,.forestStage #f6bar{position:absolute;inset:17px 22px auto;justify-content:space-between;pointer-events:none}
+.forestStage .f6title,.forestStage .f6nav,.forestStage #f6res,.forestStage .f6hint,.forestStage .f6focus,.forestStage #f6notice{background:linear-gradient(125deg,#103934f7,#1d4943ed);border:1.5px solid var(--line);border-radius:21px;box-shadow:0 4px 13px #051d2591,inset 0 0 0 3px #143533ad,inset 0 0 0 4px #d8bb6554;padding:9px 18px}
+.forestStage .f6title{padding:8px 20px 9px 11px;border-radius:39px 18px 18px 39px;line-height:1.35;gap:12px}
+.forestStage .f6title>i,.forestStage .f6hint>i{display:grid;place-items:center;width:51px;height:51px;border-radius:50%;background:radial-gradient(#286462,#123832);color:#ffdb8a;border:2px solid #e6c785;box-shadow:inset 0 3px 4px #092f39}
+.forestStage .f6title strong{font:900 24px/1.2 "Songti SC",serif;letter-spacing:4px}
+.forestStage small{font-size:14px;color:#ecddb4;font-weight:550;line-height:1.45}
+.forestStage #f6res{font-size:15px;gap:17px;padding:10px 20px;border-radius:30px}
+.forestStage #f6res span{gap:5px}.forestStage #f6res svg{width:18px;color:#bfdfa7}
+.forestStage .f6nav{padding:7px 9px;border-radius:30px;gap:3px}
+.forestStage button{pointer-events:auto;justify-content:center;min-height:38px;font-size:16px;padding:6px 13px;gap:6px;border-radius:24px;color:var(--light);white-space:nowrap}
+.forestStage button:hover,.forestStage button:focus-visible{background-color:#efdb9c24;scale:1.025}
+.forestStage button.f6question{border:1px solid #ffda8999;min-height:28px;width:28px;height:28px;padding-left:15px}
+.forestStage #f6bar{inset:auto 22px 18px;align-items:flex-end}
+.forestStage #f6bar>button,.forestStage #f6modal button:where(:not(.unknown,.f6cards button,.f6tabs button)){background:linear-gradient(#276352,#184a41);border:2px solid #e2bd7b;box-shadow:inset 0 0 0 2px #123b31,0 3px 6px #24352d66;text-shadow:0 1px #2a4935;min-height:43px;padding:7px 19px}
+.forestStage #f6bar button.main,.forestStage #f6modal button.main{background:linear-gradient(#ffedb2,#f6bd5a);color:#60391d;border:2px solid #86542b;box-shadow:inset 0 0 0 2px #fff1b7,inset 0 -5px #d6843445,0 4px 10px #1915125e;text-shadow:0 1px #fff6ce;min-height:47px;padding:8px 23px}
+.forestStage .f6hint{gap:13px;padding:10px 20px 10px 12px;border-radius:34px 19px 19px 34px;min-width:464px}.forestStage .f6hint b{font-size:18px;color:#fff3c7}.forestStage .f6hint small{font-size:15px}.forestStage .f6hint>i{width:44px;height:44px}
+.forestStage #f6notice{pointer-events:none;position:absolute;top:100px;left:50%;transform:translate(-50%,-6px);transition:opacity .2s,transform .2s;opacity:0;z-index:6;white-space:nowrap}.forestStage #f6notice.show{opacity:1;transform:translate(-50%,0)}
+.forestStage .f6focus{margin:auto;padding:12px 20px;gap:24px;pointer-events:auto}.forestStage .f6focus>div{width:223px;font-size:15px}.forestStage .f6focus i,.forestStage #f6meter{display:block;height:7px;border-radius:8px;margin-top:6px;background:#081e23}
+.forestStage #f6meter{background:#9ee1bd}.forestStage.isCamera #f6res{display:none}
+.forestStage #f6modal{position:absolute;inset:0;display:grid;place-items:center;z-index:5;background:#0822278a;backdrop-filter:blur(3px)}.forestStage #f6modal:empty{display:none}
+.forestStage #f6modal>section{width:670px;max-height:670px;padding:23px 30px 26px;background:radial-gradient(ellipse at 60% 30%,#fffdf1,#fcf2d8 74%,#f0d395);color:#55452f;border-radius:24px;border:3px solid #584327;box-shadow:inset 0 0 0 3px #fff8d4,inset 0 0 0 5px #bea069,0 15px 36px #0d262dd4;overflow-y:auto;animation:f6rise .3s ease both}
+.forestStage #f6modal header{justify-content:space-between;border-bottom:1px solid #c8a87385;padding-bottom:13px;margin-bottom:14px}
+.forestStage #f6modal small{color:#7a5b35}.forestStage #f6modal h2{font:900 27px/1.25 "Songti SC",serif;margin-top:4px;color:#184b3f}.forestStage #f6modal h2 span{color:#b77723;letter-spacing:2px;font-size:20px}
+.forestStage #f6modal p{font-size:16px;line-height:1.7;font-weight:500;margin:14px 0}.forestStage #f6modal p b{color:#1d6251}
+.forestStage #f6modal button.f6close{width:38px;height:38px;min-height:38px;padding:0;font-size:25px;line-height:1}
+.forestStage #f6modal button.mute{background:#e3d7bc;color:#847458;box-shadow:inset 0 0 0 2px #f9f4d4;text-shadow:none;border-color:#cbb68c}
+.forestStage #f6modal footer{justify-content:flex-end;gap:13px;margin-top:19px}.forestStage #f6modal footer span{font-size:15px;margin-right:auto;color:#705937}
+.forestStage .f6tabs,.forestStage .f6lineup,.forestStage .f6cards{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.forestStage .f6tabs button,.forestStage .f6cards button{color:#284c3a;border:1.3px solid #dcbf87;background:#fffdf08c;border-radius:14px;padding:10px 11px;gap:8px;font-size:17px}.forestStage .f6tabs button.selected{background:#215749;color:#ffefbb}.forestStage #f6modal .f6tabs button.selected small{color:#efd08b}
+.forestStage .f6lineup{margin:17px 0 20px}.forestStage .f6lineup>div{text-align:center;display:grid;justify-items:center;gap:3px}.forestStage .f6lineup b{color:var(--ink)}.forestStage .f6budget{justify-content:space-between;font-size:15px;color:#275442;background:#e6ebcc;border-radius:13px;padding:12px 16px}
+.forestStage .f6ex{text-align:center;margin-top:12px}.forestStage #f6modal>section.f6book{width:822px}.forestStage .f6cards button{justify-content:flex-start;text-align:left;padding:12px;gap:14px;min-height:122px;box-shadow:0 2px 0 #ac814231}
+.forestStage .f6cards em{display:block;font-size:14px;font-style:normal;color:#a96821;margin-top:4px}.forestStage .unknown .arttile6,.forestStage .f6unknown .arttile6{filter:sepia(.86) brightness(.25);opacity:.32}.forestStage .f6unknown{text-align:center}
+.forestStage #f6modal>section.f6picture{width:830px}.forestStage .f6develop{gap:24px}.forestStage #f6print{width:425px;height:300px;transform:rotate(-1deg);box-shadow:0 2px 10px #573e2644;border:1px solid #523e283d}
+.forestStage .f6develop b{color:#285447;font-size:20px}.forestStage #f6modal .f6develop p{font:600 19px/1.8 "Songti SC",serif}.forestStage #f6modal .f6develop small{font-size:16px;padding:12px 14px;background:#f2e5c7;border-radius:10px}
+.forestStage .f6missions>div{display:grid;align-items:center;grid-template-columns:1.1fr 64px 1.4fr 109px;gap:10px;min-height:58px;font-size:16px;border-bottom:1px dashed #ceb27a8a}.forestStage .f6missions b{color:#2a5b47}.forestStage #f6modal .f6missions button{font-size:15px;min-height:36px;padding:4px 10px}
+@keyframes f6rise{from{transform:translateY(9px);opacity:.4}to{transform:none;opacity:1}}
+
+/* 月灯巡路 */
+.forestStage .f6outside{position:absolute;left:22px;top:102px;pointer-events:none}
+.forestStage .f6outside button{font-size:17px;gap:9px;padding:7px 21px 7px 11px;background:linear-gradient(#fff1be,#ffc55e);border:2px solid #664023;box-shadow:inset 0 0 0 2px #fff1b7,inset 0 -5px #d6843445,0 4px 10px #1915125e;color:#59361c;text-shadow:0 1px #ffefc8;border-radius:28px}
+.forestStage .f6outside .f6mini,.forestStage.f6roam .f6trail,.forestStage.isCamera .f6outside{display:none}
+.forestStage.f6roam .f6outside .f6mini{display:grid;gap:3px;background:#183e35e8;border:2px solid #cdab61;box-shadow:0 4px 11px #13231266,inset 0 0 0 3px #17463b;color:#ffeab6;text-shadow:0 1px 1px #143527;padding:7px 7px 5px;border-radius:17px;font-size:14px}
+.forestStage #f6mini{width:170px;height:103px;border-radius:10px}
+.forestStage.f6roam #f6notice{top:97px;max-width:732px;text-align:center;white-space:normal}
+.forestStage.f6roam:has(#f6modal:not(:empty)) #f6notice{top:10px}
+.forestStage #f6modal>section.f6large{width:956px}
+.forestStage #f6modal>section.f6study{width:735px}
+.forestStage #f6modal .f6specimen{display:flex;align-items:center;gap:32px;min-height:193px;padding:6px 13px 16px}.forestStage #f6modal .f6specimen h2{font-size:23px}
+.forestStage .f6specimen .arttile6{filter:drop-shadow(0 9px 6px #79523138)}
+.forestStage .f6atlas{position:relative;border:2px solid #966330;border-radius:19px;overflow:hidden}.forestStage #f6chart{display:block;width:100%;height:410px}
+.forestStage #f6modal .f6atlas .f6pin{position:absolute;translate:-50% -50%;min-height:37px;padding:5px 15px;font-size:16px}
+.forestStage #f6modal .f6atlas .f6pin.green{background:linear-gradient(#fff4bd,#f7c66f);color:#573417;text-shadow:0 1px #fff5ce}

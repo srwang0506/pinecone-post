@@ -1,0 +1,34 @@
+/* 手绘邮路地图 */
+.av6{--teal:#214e45;position:relative;display:grid;grid-template-rows:71px 504px 75px;width:1148px;height:658px;background:radial-gradient(ellipse at 32% 52%,#fffdf0,#f9edc9 75%,#f1d298);border:4px solid #5d3923;border-radius:30px;box-shadow:inset 0 0 0 3px #ffefb9,inset 0 0 0 5px #af7042,0 12px 30px #27190b61;font:600 16px/1.4 "PingFang SC","Microsoft YaHei",sans-serif;color:#674526;justify-content:center}
+.av6 header,.av6 footer,.av6 .avStat,.av6 nav,.av6 .avLinks{display:flex;align-items:center;gap:12px}
+.av6 header,.av6 footer{padding:0 2px}
+.av6 header h2{font:900 27px/1.2 "Songti SC","STSong",serif;color:var(--teal);margin:0;letter-spacing:1px}
+.av6 header .avStat{margin-left:14px;font-size:15px;gap:21px;color:#77593a}
+.av6 .avStat b{font:800 20px 'Trebuchet MS',sans-serif;color:#a44a27}
+.av6 nav{margin-left:auto;gap:2px;background:#e7d5ab;padding:4px;border:1px solid #b69a64;border-radius:25px;box-shadow:inset 1px 2px 4px #74442320}
+.av6 nav button{font-size:15px;min-width:78px;border-radius:20px;padding:7px 16px;color:#75542e}
+.av6 nav button.on,.av6 .avClose{background:linear-gradient(#34675b,#184539);color:#fff1c2;box-shadow:0 2px 2px #34190726}
+.av6 .avClose{font-size:24px;line-height:1;width:39px;height:39px;border:2px solid #976832;border-radius:50%;box-shadow:inset 0 0 0 2px #ffebb5;margin-left:5px}
+.av6 .avField{position:relative;width:1104px;height:504px;isolation:isolate;border-radius:16px;overflow:hidden;background:#b8d47c;box-shadow:0 0 0 2px #906738,0 0 0 4px #ffefbc}
+.av6 .avField::after{content:"";position:absolute;inset:0;border-radius:16px;box-shadow:inset 0 0 17px #70462175,inset 0 0 0 2px #fff6cc80;pointer-events:none}
+.av6 canvas{width:1104px;height:504px;display:block}
+.av6 .avPin{position:absolute;translate:-50% -60px;display:grid;justify-items:center;place-content:center;gap:0;min-width:101px;min-height:85px;filter:drop-shadow(0 2px 1.5px #68432f5c);overflow:visible}
+.av6 .avPin i{display:block;width:73px;height:67px;background-repeat:no-repeat;filter:drop-shadow(0 1px 0 #fff9cd);transition:transform .18s;transform-origin:50% 85%}
+.av6 .avPin b{white-space:nowrap;position:relative;padding:2px 11px;z-index:1;line-height:1.45;border-radius:14px;font-weight:800;font-size:15px;color:#57381b;background:linear-gradient(#fffbe4,#ffedbc);border:1.5px solid #805020;margin-top:-4px}
+.av6 .avPin u{position:absolute;top:4px;right:7px;display:grid;place-items:center;background:#24715b;font-weight:850;line-height:1;text-decoration:none;color:white;border:2px solid #ffedaa;width:23px;height:23px;border-radius:100%;z-index:2}
+.av6 .avPin.avLocked u{background:#745847}.av6 .avPin.avLocked i{filter:saturate(.51)}
+.av6 .avPin.avDone b,.av6 .avPin.avMain b{background:linear-gradient(#387567,#164438);border-color:#fff0b3;color:#fff8d5}
+.av6 .avPin.avMain b{background:linear-gradient(#ab4e32,#893619)}
+.av6 .avPin:is(:hover,:focus-visible){z-index:4}
+.av6 .avPin:is(:hover,:focus-visible) i{transform:scale(1.13) translateY(-3px)}
+.av6 .avPin:is(:hover,:focus-visible) b{background:#fff7ba;color:#7b3514}
+.av6 .avHere{position:absolute;z-index:5;translate:-50% -50%;width:15px;height:15px;border:2px solid #fffbe0;border-radius:50%;background:#e83c22;pointer-events:none;box-shadow:0 0 0 1px #8d3026,0 2px 6px #42250778}
+.av6 .avHere:after{content:"";display:block;position:absolute;inset:-3px;border-radius:50%;border:2px solid #ec5629;animation:avBeacon 2s ease-out infinite}
+@keyframes avBeacon{from{scale:.95;opacity:.8}to{scale:2.3;opacity:0}}
+.av6 .avCompass{position:absolute;top:13px;right:14px;pointer-events:none;font:bold 15px "Songti SC",serif;text-align:center;width:41px;height:41px;border-radius:50%;line-height:1.2;color:#613824;border:1px solid #693b20a0;background:#fff5d5ae;box-shadow:inset 0 0 0 2px #f0d799}
+.av6 .avCompass:after{content:"";position:absolute;top:17px;left:11px;width:17px;height:18px;clip-path:polygon(50% 0,96% 100%,50% 78%,5% 100%);background:linear-gradient(90deg,#a3411f 50%,#653920 50%)}
+.av6 .avLegend b,.av6 .avLegend small{display:block}
+.av6 .avLegend b{font-size:17px;color:var(--teal)}.av6 .avLegend small{font-size:14px;color:#715037;margin-top:2px}
+.av6 .avLinks{margin-left:auto;gap:7px}
+#game .av6 .avLinks .btn{background:linear-gradient(#437f6b,#245847);color:#fffadf;font:700 15px "PingFang SC",sans-serif;min-height:38px;padding:7px 17px;border-radius:19px;border:1px solid #284c3c;box-shadow:inset 0 1px 1px #96bf95,inset 0 -3px 1px #184532,0 2px 3px #69392029;text-shadow:none}
+.av6 header button:hover,.av6 .avLinks button:hover{filter:brightness(1.12)}

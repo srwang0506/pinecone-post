@@ -1,0 +1,50 @@
+const f=require('fs'), read=n=>f.readFileSync('work/v6/'+n,'utf8'),put=(n,t)=>f.writeFileSync('work/'+n,t)
+let dev=process.argv[2],prefix=dev?'work/'+dev+'6/':'work/'
+if(dev)f.mkdirSync(prefix,{recursive:true})
+function optional(n){return f.existsSync('work/v6/'+n)?read(n):''}
+let areas=dev?[dev,...(dev==='neighbors'?[]:['neighbors'])]:['mine','lake','forest','interiors','island','atlasview','meadow','gazette','breeding','revive','sail','market','fair','companion','clap','neighbors']
+let s=read('prior.js'), h=read('prior.html')
+function rep(a,b){if(!s.includes(a))throw Error(a);s=s.replace(a,b)}
+rep("function go(i,first=false){if(!allowScene(i))return;","function go(i,first=false){if(!allowScene(i))return;if(R.active)R.leave(i);")
+rep("function hud(){","function hud(){if(R.active)return R.hud();")
+rep("let editBar=editing?", "let editBar=editing?")
+rep("+editBar+exits()", "+editBar+exits()+'<button class=\"outdoors\" onclick=\"R.enter(scene)\">↖ 出门 · 大世界</button>'")
+rep("if($('shade').children.length)return;\nlet d=", "if(R.active)return R.frame(t,dt);if($('shade').children.length)return;\nlet d=")
+rep("function worldMap(){","function worldMap(){if(R.active)return R.map();")
+rep("function burst(x,y,k,t){","function burst(x,y,k,t){if(R.active)return;")
+rep("function beds(){","function beds(){if(R.active)return;")
+rep("function actors(){","function actors(){if(R.active)return;")
+rep("function objects(){","function objects(){if(R.active)return;")
+rep("function construct(k){", "function construct(k){")
+rep("if(scene!=3)go(3);if(R.active)R.farmBuild6(k);", "if(scene!=3&&!R.active)go(3);if(R.active&&scene===3)R.farmBuild6(k);")
+rep("if(e.key.toLowerCase()=='m'&&!$('shade').children.length)worldMap();","if(e.key.toLowerCase()=='m'&&!$('shade').children.length&&!e.repeat)worldMap();")
+rep("migrate();settle(false);save();go(3);toast('欢迎回来！')","migrate();settle(false);save();R.start();toast('欢迎回来！')")
+rep("go(V().last);toast('当前存档", "R.start();toast('当前存档")
+rep("go(newProfile?3:V().last,true);requestAnimationFrame(tick)",'')
+rep("function focusPlot(){","function focusPlot(){if(R.active)return;")
+rep("btn('前往东岸','go(13)','green')","btn('前往东岸',R.active?'R.navigate(13)':'go(13)','green')")
+rep("btn('灌溉全田','go(3);irrigate()','green')","btn('灌溉全田',R.active?'hide();irrigate()':'go(3);irrigate()','green')")
+rep("btn('扩建农田','go(3);chooseTool(6)','green')","btn('扩建农田',R.active&&scene==3?'hide();chooseTool(6)':'go(3);chooseTool(6)','green')")
+rep("if(scene!=2)enterRoom(V().custom)","if(scene!=2||R.active)enterRoom(V().custom)")
+rep("function backup(){","function backup(){if(R.active)R.remember();")
+rep("localStorage.setItem(key,JSON.stringify(S));localStorage.setItem('pinepost.v6.current',k)", "if(R.active)R.remember();localStorage.setItem(key,JSON.stringify(S));localStorage.setItem('pinepost.v6.current',k)")
+rep("function wear(i){S.shirts=i;", "function wear(i){S.flags.r4_wear=1;S.shirts=i;")
+rep("row(me(119),'<div class=\"col\">'", "row(me(119),btn(S.flags.r4_wear?'切回飞行服':'穿上自选装','R.sealSky();closet()'),'<div class=\"col\">'")
+rep("function profile(){panel('我的居民证',row(me(152)", "function profile(){panel('我的居民证',row(!S.flags.r4_wear?R.portrait(0,141,152):me(152)")
+rep("+(V().build[2]>=3?1:0);change(gid", "+(V().build[2]>=3?1:0)+(S.flags.r4_sklv0===3?1:0);change(gid")
+rep("*(V().build[1]==3?2:1);sum", "*(V().build[1]==3?2:1)+(S.flags.r4_sklv1===3?1:0);sum")
+rep("lootMaterial(i,2);result[0]+=2;stats();gain(15,7,'探索完成！额外获得'+mats[i]+' × 2')", "let bonus=!sand&&S.flags.r4_sklv1===3?3:2;lootMaterial(i,bonus);result[0]+=bonus;stats();gain(15,7,'探索完成！额外获得'+mats[i]+' × '+bonus)")
+s=s.replaceAll("Math.round(n*(1+.2*Math.max(0,V().build[1]-1)))","Math.round(n*(1+.2*Math.max(0,V().build[1]-1)))+(S.flags.r4_sklv2===3?40:0)").replace("cash(Math.round(r*(1+.2*Math.max(0,V().build[1]-1))))","cash(Math.round(r*(1+.2*Math.max(0,V().build[1]-1)))+(S.flags.r4_sklv2===3?40:0))")
+s=s.replaceAll("松果邮局 · 河谷新家","松果邮局 · 晚星车站")
+h=h.replace("松果邮局 · 河谷新家","松果邮局 · 晚星车站").replace('</style>',read('road.css')+read('post.css')+areas.map(n=>optional(n+'6.css')).join('\n')+(dev?'':optional('station6.css'))+'\n</style>').replace('<main id="game">','<canvas id="wild"></canvas><div id="roadHUD"></div><main id="game">')
+rep("btn('庭院装饰','yard()')","btn('庭院装饰','yard()')+'<button class=\"btn green\" data-air=\"yard5\" data-no=\"0\">家园设施</button>'")
+let code=['frames','sheets','engine','look','land','horticulture','draw','adventure','hud','walk','sky','voyage','yard5','friends5','isles','grid6','shared6','seasons6','voices6'].map(i=>read(i+'.js')).join('\n')
+code+='\n'+areas.map(n=>optional(n+'6.js')).join('\n')+'\n'+(dev?"function region6(){hide()} function migrateMap6(){}function ensureLand6(){populate()}function placeTrails6(){}function nearTrail6(){return false}function trailFloor6(){}function wildlife6(){}function trekCount6(){return 0}function radarObjects6(){return []}function atlasBook6(){}function districtBook6(){}function local6(){}function openZone6(){}function track6(){}function harvest6(){}function cf6(){return 0}function cargo6(){}function cargoActive6(){return false}function freightMove6(){}":['trails6','station6','freight6'].map(n=>read(n+'.js')).join('\n'))
+let exported=dev?(dev+'6,'):'resident,diary6,clap6,market6,companion6,fair6,sail6,revive6,region6,openZone6,cargo6,breeding6,meadow6,gazette6,interiors6,mine6,lake6,forest6,island6,'
+
+let game=s+'\nconst R=(()=>{\n'+code+'\nreturn {'+exported+'fieldFX6,farmBuild6,works6,nearCam6,start,enter,leave,port,sealSky,portrait:stamp5,navigate,remember,hud:overlay,frame,map,float, get active(){return active}}})();\nR.start();requestAnimationFrame(tick);\n'
+new Function(game)
+if(dev){
+ let pics=Array.from({length:61},(_,i)=>'data:image/webp;base64,'+f.readFileSync('work/'+(i==19?25:i==25?19:f.existsSync('work/'+i+'.webp')?i:i>=46?32:39)+'.webp').toString('base64'))
+ f.writeFileSync(prefix+'test.html',h.replace('__ART__',JSON.stringify(pics))+game+'\nsetTimeout(()=>{'+(dev=="island"?'S.flags.r4_skdock=1;S.flags.r4_skarr0=1;S.flags.r4_skarr1=1;S.flags.r4_skarr2=1;':'')+'R.'+dev+'6.open()},300);\n</script></body></html>')
+}else{put('game.js',game);put('base.html',h);put('build.cjs',read('pack.cjs'))}

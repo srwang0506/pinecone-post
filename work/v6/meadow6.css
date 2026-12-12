@@ -1,0 +1,38 @@
+.meadow6{--green:#214f43;--paper:#fff4d1}
+.meadow6 #mdWorld{width:100%;height:100%;display:block;touch-action:none}
+.meadow6 header,.meadow6 footer,.meadow6 nav,.meadow6 .mdPlaque,.meadow6 .mdHead,.meadow6 .mdFoot,.meadow6 .mdBowl,.meadow6 .mdFace,.meadow6 .mdJob,.meadow6 button{display:flex;align-items:center;gap:11px}
+.meadow6 header,.meadow6 footer{position:absolute;inset:18px 19px auto;justify-content:space-between;pointer-events:none}
+.meadow6 footer{inset:auto 19px 18px;align-items:end}
+.meadow6 button{pointer-events:auto;justify-content:center;padding:7px 15px;min-height:39px;border-radius:21px;color:var(--paper);font-weight:700;font-size:16px;white-space:nowrap}
+.meadow6 .mdPlaque,.meadow6 nav,.meadow6 #mdTip,.meadow6 #mdMini,.meadow6 #mdPop{color:var(--paper);background:linear-gradient(165deg,#326752,#143e38);padding:7px 14px;border:2px solid #624026;box-shadow:inset 0 0 0 2px #f5da9a,inset 0 0 0 4px #3c5335,0 3px 10px #47312561;border-radius:26px}
+.meadow6 header h2{color:var(--paper);font-size:23px;letter-spacing:3px}
+.meadow6 .mdPlaque{border-radius:40px 22px 22px 40px;padding-right:24px}
+.meadow6 header small,.meadow6 footer small,.meadow6 #mdMini small{color:#ffe9b9;line-height:1.4;font-size:14px;font-weight:500}
+.meadow6 nav{gap:1px;border-radius:31px;padding:6px 10px}
+.meadow6 button:hover{filter:brightness(1.08);background-color:#fff9bd29}
+.meadow6 #mdMini{position:absolute;top:96px;right:21px;display:grid;justify-items:center;gap:1px;padding:6px 6px 3px;border-radius:17px}
+.meadow6 #mdRadar{width:141px;height:108px;border-radius:12px}
+.meadow6 #mdTip{padding:3px 9px;border-radius:24px}
+.meadow6 #mdTip button{display:block;text-align:left}
+.meadow6 #mdTip b{font-size:18px}
+.meadow6 #mdPop{position:absolute;top:104px;left:50%;translate:-50% -6px;opacity:0;transition:opacity .2s,translate .2s;pointer-events:none;z-index:8;padding:9px 21px}
+.meadow6 #mdPop.show{opacity:1;translate:-50% 0}
+.meadow6 #mdPane{position:absolute;inset:0;display:grid;place-items:center;z-index:5;background:#153c3880;backdrop-filter:blur(3px)}
+.meadow6 #mdPane:empty{display:none}
+.meadow6 #mdPane section{width:636px;padding:23px 30px 28px;border:3px solid #6e4626;border-radius:28px;box-shadow:inset 0 0 0 3px #fff5d7,inset 0 0 0 5px #c39053,0 13px 39px #28170b75;background:radial-gradient(ellipse at 48% 14%,#fffdf4,#fbf1d6 77%,#edd39a)}
+.meadow6 .mdHead{justify-content:space-between;border-bottom:1px solid #d8b575;padding-bottom:13px;margin-bottom:16px}
+.meadow6 #mdPane button{background:linear-gradient(#43826a,#245746);border:1.5px solid #345138;box-shadow:inset 0 -3px #14433056,0 2px 0 #502d1821}
+.meadow6 #mdPane .mdHead button{min-width:39px;padding:0;font-size:25px;line-height:1}
+.meadow6 button.sun,.meadow6 #mdPane button.sun{background:linear-gradient(#fff2be,#f7bb56);color:#583519;border:1.5px solid #9c622d;box-shadow:inset 0 2px #fff2ca,inset 0 -4px #c4702b61}
+.meadow6 #mdPane .mdList{width:919px}.meadow6 .mdCards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.meadow6 #mdPane .mdCards button{border-radius:15px;padding:11px 12px;min-height:120px;color:var(--green);border:1px solid #e3c485;background:#fffce9;box-shadow:0 3px 0 #a57f4a24;justify-content:flex-start;text-align:left;gap:12px}
+.meadow6 .mdCards em{display:block;color:#9c5724;font-style:normal;font-size:15px}.meadow6 #mdPane .mdCards button.mdNew{background:#ede5c7}
+.meadow6 .mdFoot{justify-content:flex-end;margin-top:18px}.meadow6 .mdFoot small{margin-right:auto}
+.meadow6 .mdBowl{background:#e5edce;border-radius:17px;padding:15px;margin-top:14px;justify-content:center;gap:10px}
+.meadow6 .mdBowl small{font-size:14px;color:#4a5a38;max-width:160px}
+.meadow6 .mdFace{gap:28px}.meadow6 .mdFace article{flex:1}.meadow6 .mdFace b{color:#ac492f;font-size:19px}
+.meadow6 .mdBond{height:9px;border-radius:9px;background:#eedebe;margin-top:8px;overflow:hidden}.meadow6 .mdBond i{display:block;height:100%;background:linear-gradient(90deg,#d87554,#f19e67)}
+.meadow6 .mdHint{font-size:14px;margin-top:17px;text-align:center}.meadow6 .mdJob{display:grid;grid-template-columns:1fr 152px 108px;border-bottom:1px dashed #c99e68;padding:7px 0}
+.meadow6 #mdPane .mdAtlas{width:806px}.meadow6 #mdAtlas{display:block;border-radius:14px;cursor:pointer}
+.meadow6 #mdWashPad{display:grid;place-items:center;width:480px;height:276px;position:relative;margin:auto;background:radial-gradient(ellipse,#fffae1,#ead3a0);border-radius:22px}
+.meadow6 #mdBrush{position:absolute;inset:0;cursor:none;touch-action:none}

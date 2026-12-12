@@ -1,0 +1,55 @@
+.cpGame.airScreen{color:#693924;user-select:none;touch-action:manipulation;text-align:center;--cpLine:#63371e;--cpShade:inset 0 0 0 3px #ffd990,0 4px 0 #6933176b,0 7px 15px #672d2750}
+.cpGame .cpDeck{position:absolute;inset:0;background:linear-gradient(180deg,#9657392e,transparent 45%,#ffac5619 60%,#8c4b398c 100%)}
+.cpGame .cpHeader,.cpGame .cpWords,.cpGame .cpSide,.cpGame .cpArena,.cpGame .cpButtons{position:absolute;display:flex;align-items:center;justify-content:center;gap:12px}
+.cpGame .cpHeader{left:20px;right:20px;top:15px;justify-content:space-between;z-index:3}
+.cpGame .cpHeader>div,.cpGame .cpNext,.cpGame .cpRow,.cpGame .cpRules,.cpGame .cpCount{display:flex;align-items:center;justify-content:center;gap:10px}
+.cpGame .cpHeader>div:first-child,.cpGame .cpTrack,.cpGame .cpNext,.cpGame .cpCount,.cpGame .cpSide b,.cpGame .cpRules{color:#fff4cd;border:2px solid var(--cpLine);box-shadow:var(--cpShade);border-radius:20px;background:linear-gradient(#246c61,#153c41);padding:8px 20px}
+.cpGame .cpHeader>div:first-child{text-align:left;min-width:229px;padding-left:14px}
+.cpGame .cpHeader strong{font:900 26px/1.32 "Songti SC","PingFang SC",sans-serif;letter-spacing:2px}
+.cpGame .cpHeader small,.cpGame .cpNext small{color:#ffdfaf;font-size:14px}
+.cpGame button{display:inline-flex;align-items:center;justify-content:center;color:#6e371d;font:800 17px/1.35 "PingFang SC","Microsoft YaHei",sans-serif;white-space:nowrap;gap:8px;border:2px solid var(--cpLine);border-radius:17px;padding:11px 18px 13px;cursor:pointer;background:linear-gradient(#fff9ce,#ffc063);box-shadow:inset 0 3px #fffadc,inset 0 -5px #df8e43,0 4px 6px #39201355;transition:transform .15s}
+.cpGame button:hover{transform:translateY(-4px);filter:brightness(1.06)}
+.cpGame button:active{transform:translateY(1px)}
+.cpGame .cpTrack{position:absolute;left:50%;transform:translateX(-50%)}
+.cpGame .cpDot{font:700 16px/34px "PingFang SC",sans-serif;display:inline-block;width:36px;height:36px;border-radius:50%;background:#0f4044;color:#ffebbf;box-shadow:inset 0 0 0 2px #d2bd8f}
+.cpGame .cpD1{background:#ffdc79;color:#714513}.cpGame .cpD2{background:#af4d3d}.cpGame .cpD3{background:#8ecfb7;color:#194949}
+.cpGame .cpWords,.cpGame .cpButtons,.cpGame .cpArena{left:50%;transform:translateX(-50%)}
+.cpGame .cpWords,.cpGame .cpScore,.cpGame .cpDuel>div,.cpGame .cpSheet section{background:linear-gradient(#fffae5,#ffe8b8);border:3px solid var(--cpLine);box-shadow:var(--cpShade);border-radius:25px}
+.cpGame .cpWords{top:123px;flex-direction:column;width:510px;padding:17px;gap:4px;z-index:2}
+.cpGame .cpWords:after{content:"";position:absolute;bottom:-12px;right:49px;width:21px;height:21px;transform:rotate(45deg);background:#ffe8b8;border:solid #63371e;border-width:0 3px 3px 0}
+.cpGame .cpWords b{font-size:23px}.cpGame .cpWords small{font-size:17px;color:#85502c}
+.cpGame .cpSide{bottom:180px;width:244px;flex-direction:column;gap:0}
+.cpGame .cpSide:before{position:absolute;content:"";background:#6b3b1b5e;box-shadow:0 1px 12px #6f3c2277;left:9%;right:9%;bottom:21px;height:36px;border-radius:50%}
+.cpGame .cpSide .paint5{display:grid;position:relative;transform-origin:50% 97%;filter:drop-shadow(0 4px 2px #61312158)}
+.cpGame .cpSide b{position:relative;font-size:17px;min-width:121px;padding:6px 20px;margin-top:-10px}
+.cpGame .cpLeft{left:126px}.cpGame .cpRight{right:126px}
+.cpGame .cpLeft .paint5{animation:cpWave 2.6s ease-in-out infinite}
+.cpGame .cpRight.cpCue0 .paint5{animation:cpLift 2.2s infinite ease-in-out}
+.cpGame .cpRight.cpCue1 .paint5{animation:cpDuck 2.2s infinite ease-in-out}
+.cpGame .cpRight.cpCue2 .paint5{animation:cpWave 1.7s infinite ease-in-out}
+.cpGame .cpSide.cpJump .paint5{animation:cpBounce .66s ease-out}
+@keyframes cpWave{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg) translateY(-3px)}}
+@keyframes cpLift{25%,65%{transform:translateY(-14px) rotate(-3deg)}50%{transform:translateY(-8px)}}
+@keyframes cpDuck{30%,70%{transform:scale(.99,.91) rotate(2deg)}50%{transform:scale(1.01,.96)}}
+@keyframes cpBounce{20%,55%{transform:translateY(-20px) rotate(4deg)}36%,72%{transform:translateY(0) scaleY(.96)}87%{transform:translateY(-33px) rotate(-4deg)}}
+.cpGame .cpArena{top:274px;width:406px;height:201px;flex-direction:column}
+.cpGame .cpScore{width:213px;padding:13px}
+.cpGame .cpScore b{display:block;font-size:36px;color:#913f28}.cpGame .cpScore span{font-size:17px}
+.cpGame .cpRules{padding:6px 17px;font-size:25px;color:#ffdd88}
+.cpGame .cpDuel{display:flex;gap:30px}
+.cpGame .cpDuel>div{display:grid;justify-items:center;min-width:131px;font-size:20px;padding:12px;animation:cpPop .28s cubic-bezier(.2,.89,.43,1.37)}
+@keyframes cpPop{from{transform:scale(.45);opacity:0}}
+.cpGame .cpButtons{bottom:37px;gap:20px;min-height:106px;width:915px}
+.cpGame [data-clap=play]{width:233px;text-align:left;border-radius:26px;gap:18px;padding:15px 16px 18px;border-width:3px}
+.cpGame [data-clap=play] b{font-size:23px;display:flex;align-items:center;gap:11px}
+.cpGame kbd{font:700 15px/24px sans-serif;border-radius:8px;background:#fff6d5;width:24px;text-align:center;box-shadow:0 2px 0 #73380959}
+.cpGame [data-move="1"]{background:linear-gradient(#f2fdff,#9ddff1);box-shadow:inset 0 3px white,inset 0 -5px #5da3cf,0 4px 6px #39201355}
+.cpGame [data-move="2"]{background:linear-gradient(#fdffdf,#c2e879);box-shadow:inset 0 3px white,inset 0 -5px #87b75a,0 4px 6px #39201355}
+.cpGame .cpNext{gap:41px;padding:15px 24px}.cpGame .cpNext b{font-size:21px}
+.cpGame .cpCount{font-size:32px;gap:21px;padding:7px 64px}.cpGame .cpCount span{animation:cpPop .16s both}.cpGame .cpCount span:nth-child(2){animation-delay:.24s}.cpGame .cpCount span:nth-child(3){animation-delay:.49s}
+.cpGame .cpPaper{position:absolute;pointer-events:none;width:9px;height:15px;top:70px;z-index:4;background:var(--clr);animation:cpFall 1.7s var(--delay) both ease-in}
+@keyframes cpFall{from{transform:translateY(-100px) rotate(11deg);opacity:0}20%{opacity:1}to{transform:translate(72px,600px) rotate(348deg);opacity:0}}
+.cpGame .cpSheet:not(:empty){position:absolute;inset:0;z-index:6;display:grid;place-items:center;background:#251d3785;backdrop-filter:blur(3px)}
+.cpGame .cpSheet section{width:702px;padding:28px 35px}
+.cpGame .cpSheet p{text-align:left;line-height:1.8}
+.cpGame .cpRow{margin:17px 0;gap:8px}
